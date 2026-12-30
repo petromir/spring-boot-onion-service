@@ -163,7 +163,7 @@
                     <plugin>
                         <groupId>org.testcontainers</groupId>
                         <artifactId>testcontainers-jooq-codegen-maven-plugin</artifactId>
-                        <version>0.0.4</version>
+                        <version>0.0.5</version>
                         <dependencies>
                             <!-- The plugin uses quite old versions -->
                             <dependency>
